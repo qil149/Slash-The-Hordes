@@ -1,6 +1,6 @@
 # CLAUDE.md — 细胞进化 (Cell Evolution)
 
-> **共享编码规范见 [~/src/AGENTS.md](../AGENTS.md)**
+> **共享编码规范见 [~/work/code/AGENTS.md](../AGENTS.md)**
 
 ## WHY — 为什么做
 
